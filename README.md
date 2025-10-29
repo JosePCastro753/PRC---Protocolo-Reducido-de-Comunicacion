@@ -1,1 +1,1 @@
-# PRC---Protocolo-Reducido-de-Comunicacion
+# PRC-Protocolo-Reducido-de-Comunicacion
